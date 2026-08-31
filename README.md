@@ -1,1 +1,18 @@
-# privacy-policy
+# Privacy Policy
+
+Central repo hosting privacy policy pages for all my apps and extensions, one repo instead of one per product. Served via GitHub Pages.
+
+Each product gets own folder; policy lives at `<category>/<product-name>/index.md`, reachable at:
+
+```text
+https://codewithemad.github.io/privacy-policy/<category>/<product-name>/
+```
+
+## Structure
+
+- `apps/` — policies for mobile apps
+- `extensions/` — policies for browser extensions
+
+## Products
+
+<!-- add links here as products ship -->
