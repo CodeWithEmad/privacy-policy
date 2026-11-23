@@ -16,3 +16,7 @@ https://codewithemad.github.io/privacy-policy/<category>/<product-name>/
 ## Products
 
 - [Image to PDF](https://codewithemad.github.io/privacy-policy/apps/image-to-pdf/)
+- [Minesweeper](https://codewithemad.github.io/privacy-policy/apps/minesweeper/)
+- [Chess Clock](https://codewithemad.github.io/privacy-policy/apps/chess-clock/)
+- [CoreFlow (Kegel Practice)](https://codewithemad.github.io/privacy-policy/apps/kegel-practice/)
+- [Disco Light](https://codewithemad.github.io/privacy-policy/apps/disco-light/)
