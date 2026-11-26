@@ -6,7 +6,7 @@ Who's Got the Bomb ("we", "our", or "us") is a mobile party game. This policy ex
 
 ## Data stored only on your device
 
-Your settings (theme, sound, vibration), the number of rounds played, how many times the app was opened, and a few flags (for example, "onboarding finished") are saved locally. They are never sent to us and are deleted when you uninstall the app.
+Your settings (theme, sound, vibration), the number of rounds played, how many times the app was opened, when you were last asked to rate it, whether you removed ads, and a few flags (for example, "onboarding finished") are saved locally. They are never sent to us and are deleted when you uninstall the app.
 
 ## Data collected by third-party services
 
@@ -34,9 +34,17 @@ The app downloads small settings (for example, how often ads appear). This reque
 
 [Firebase privacy and security](https://firebase.google.com/support/privacy)
 
+### In-app purchases
+
+You can optionally buy "Remove ads" or support the developer. Payments are handled entirely by Google Play or the Apple App Store; we never receive your payment details. The app only learns that a purchase succeeded and stores that on your device. With consent where required, Firebase Analytics may also record that a purchase happened.
+
+### Feedback email
+
+If you choose "Send feedback", your own email app opens. We receive only what you send, and use it to answer you and improve the game.
+
 ### Store review prompt
 
-After a few rounds the app may ask you to rate it. This prompt is provided and handled by Google Play or the Apple App Store.
+After a few app starts the app may ask you to rate it. This prompt is provided and handled by Google Play or the Apple App Store.
 
 ## Permissions
 
