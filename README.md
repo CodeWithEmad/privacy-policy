@@ -20,3 +20,4 @@ https://codewithemad.github.io/privacy-policy/<category>/<product-name>/
 - [Chess Clock](https://codewithemad.github.io/privacy-policy/apps/chess-clock/)
 - [CoreFlow (Kegel Practice)](https://codewithemad.github.io/privacy-policy/apps/kegel-practice/)
 - [Disco Light](https://codewithemad.github.io/privacy-policy/apps/disco-light/)
+- [Who's Got the Bomb](https://codewithemad.github.io/privacy-policy/apps/bomb-pass/)
