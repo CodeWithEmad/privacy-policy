@@ -21,3 +21,4 @@ https://codewithemad.github.io/privacy-policy/<category>/<product-name>/
 - [CoreFlow (Kegel Practice)](https://codewithemad.github.io/privacy-policy/apps/kegel-practice/)
 - [Disco Light](https://codewithemad.github.io/privacy-policy/apps/disco-light/)
 - [Who's Got the Bomb](https://codewithemad.github.io/privacy-policy/apps/bomb-pass/)
+- [Relaxing Sounds](https://codewithemad.github.io/privacy-policy/apps/relaxing-sounds/)
