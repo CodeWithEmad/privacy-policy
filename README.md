@@ -24,3 +24,4 @@ https://codewithemad.github.io/privacy-policy/<category>/<product-name>/
 - [Who's Got the Bomb](https://codewithemad.github.io/privacy-policy/apps/bomb-pass/)
 - [Relaxing Sounds](https://codewithemad.github.io/privacy-policy/apps/relaxing-sounds/)
 - [Little Jigsaw](https://codewithemad.github.io/privacy-policy/apps/puzzle-kids/)
+- [Hafez](https://codewithemad.github.io/privacy-policy/apps/hafez/)
