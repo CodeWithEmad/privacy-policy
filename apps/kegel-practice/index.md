@@ -1,6 +1,6 @@
 # Privacy Policy for CoreFlow
 
-Last updated: 2026-12-22
+Last updated: 2026-12-23
 
 CoreFlow ("we", "our", or "us") is a mobile app for pelvic-floor (Kegel) exercise routines. This policy explains what the app stores on your device, what is sent to third-party services, and the choices you have. We do not create accounts, and we do not sell your data.
 
@@ -8,7 +8,11 @@ CoreFlow ("we", "our", or "us") is a mobile app for pelvic-floor (Kegel) exercis
 
 Your settings, language, name (if you enter one), reminders, exercise progress, history and statistics are saved locally. So are your answers to the first questions (for example your sex, goal and health situation) and to the weekly check-in (for example control and leaks). We use them only to choose and adjust your program. All of this stays on your device: it is never sent to us or to anyone else, and it is deleted when you uninstall the app or clear its data. The app does not read health data from other apps or sensors.
 
-If you turn on your phone's own backup, the operating system may include this data in your personal backup, under the terms of Google or Apple.
+On Android, the app leaves its data out of Google's cloud backup. If you copy your apps directly from an old phone to a new one, the data can be copied too. On iPhone, your personal iCloud or computer backup may include it, under Apple's terms.
+
+If you set a PIN, it is kept in your phone's encrypted storage and never leaves the device. We do not know it and cannot recover it.
+
+You can save a backup file with your history, progress, answers, name and settings. You choose where it goes, for example a folder on your phone or your own cloud storage, whose terms then apply. The file is not encrypted and does not contain your PIN. We never receive it.
 
 ## Data collected by third-party services
 
