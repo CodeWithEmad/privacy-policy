@@ -1,6 +1,6 @@
 # Privacy Policy for Mafia
 
-Last updated: 2026-11-28
+Last updated: 2026-12-23
 
 Mafia ("we", "our", or "us") is a mobile party game. This policy explains what the app stores on your device, what is sent to third-party services, and the choices you have. We do not create accounts, and we do not sell your data.
 
@@ -15,6 +15,8 @@ The narrator uses the text-to-speech engine of your device. Spoken lines can inc
 ## Data collected by third-party services
 
 The app uses Google services. They collect data according to Google's own policies, linked below.
+
+**Version 1.0 of Mafia shows no ads, offers no purchases, does not use the advertising ID and does not collect analytics.** It uses only Firebase Crashlytics and Firebase Remote Config. The sections about AdMob, Firebase Analytics and in-app purchases apply only from a later version that includes them.
 
 ### Google AdMob (ads)
 
@@ -48,12 +50,12 @@ If you choose "Send feedback", your own email app opens. We receive only what yo
 
 ### Store review prompt
 
-After a few app starts the app may ask you to rate it. This prompt is provided and handled by Google Play or the Apple App Store.
+After a few finished games the app may ask you to rate it. This prompt is provided and handled by Google Play or the Apple App Store.
 
 ## Permissions
 
 - **Internet / network state**: needed for ads, analytics, crash reports and remote settings. The game itself is fully playable offline.
-- **Advertising ID**: used by AdMob as described above.
+- **Advertising ID**: not used in version 1.0; used by AdMob as described above in versions with ads.
 - **Vibration**: haptic feedback during play. You can turn it off in Settings.
 - The screen is kept on while a game is running.
 
