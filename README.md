@@ -27,3 +27,4 @@ https://codewithemad.github.io/privacy-policy/<category>/<product-name>/
 - [Little Jigsaw](https://codewithemad.github.io/privacy-policy/apps/puzzle-kids/)
 - [Hafez](https://codewithemad.github.io/privacy-policy/apps/hafez/)
 - [Simple Flash Card](https://codewithemad.github.io/privacy-policy/apps/simple-flash-card/)
+- [Plant Reminder](https://codewithemad.github.io/privacy-policy/apps/plant-reminder/)
