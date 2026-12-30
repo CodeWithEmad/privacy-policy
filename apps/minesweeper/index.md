@@ -1,12 +1,12 @@
 # Privacy Policy for Minesweeper
 
-Last updated: 2026-11-22
+Last updated: 2026-12-30
 
 Minesweeper ("we", "our", or "us") is a mobile game. This policy explains what the app stores on your device, what is sent to third-party services, and the choices you have. We do not create accounts, and we do not sell your data.
 
 ## Data stored only on your device
 
-Your settings (theme, style, timer speed, vibration, sound), level progress, stars, statistics, streaks, achievements, daily-challenge and classic best times, equipped cosmetics, and a few flags (for example, "onboarding finished") are saved locally. They are never sent to us and are deleted when you uninstall the app.
+Your settings (theme, style, timer speed, vibration, sound), level progress, stars, statistics, streaks, achievements, daily-challenge and classic best times, equipped cosmetics, and a few flags (for example, "onboarding finished") are saved locally. They are never sent to us and are deleted when you uninstall the app. On Android, achievements you unlock are also sent to Google Play Games (below).
 
 ## Data collected by third-party services
 
@@ -33,6 +33,14 @@ If the app crashes, a report is sent containing the crash stack trace, device mo
 The app downloads small settings (for example, how often ads appear). This request includes your installation identifier and basic device information. The app works with built-in defaults when offline.
 
 [Firebase privacy and security](https://firebase.google.com/support/privacy)
+
+### Google Play Games Services (Android)
+
+If you use Google Play Games on your device, the app signs you in to it and sends the achievements you unlock, so they show in your Play Games profile. Google receives your Play Games player ID and the achievement progress; we do not receive or store your name, email or player ID. What others can see follows your Play Games profile settings, where you can also delete this game's data. The game works fully without signing in.
+
+The Play Games software also collects diagnostics and usage data to keep the service stable, and your gamer name and avatar belong to your Play Games account.
+
+[What the Play Games SDK collects](https://developer.android.com/games/pgs/data-collection) · [Google Privacy Policy](https://policies.google.com/privacy)
 
 ### Store review prompt
 
