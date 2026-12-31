@@ -1,33 +1,32 @@
 # Privacy Policy for Disco Light
 
-Last updated: 2026-08-31
+Last updated: 2026-12-31
 
-Disco Light ("we", "our", or "us") respects your privacy. This app does not collect, store, or share any personal data.
+Disco Light ("we", "our", or "us") respects your privacy. We do not create accounts, we do not collect your data ourselves, and we do not sell it.
 
-## Data Collection
+## Data stored only on your device
 
-None. The app does not use analytics, ads, or any network services. Disco Light controls your device's built-in flashlight (torch), and optionally its microphone to react to ambient sound. Microphone audio is processed on your device only, in real time, to trigger the light — it is never recorded, stored, or transmitted anywhere.
+Your settings, whether you removed ads, and how often you opened the app are saved locally and deleted when you uninstall the app.
 
-## Data Usage
+The optional sound-reactive mode listens through the microphone to drive the light. The audio is processed on your device in real time; it is never saved or transmitted.
 
-Since no data is collected, no data is used, analyzed, or shared.
+## Third-party services
+
+- **Google AdMob**: shows ads unless you removed them. Google may process your IP address, device information and how you interact with ads. The app does not request the advertising ID. Where consent is required, Google's consent form asks first, and you can change your answer under "Privacy options" in Settings. See [Google's advertising policy](https://policies.google.com/technologies/ads).
+- **Google Play / App Store billing**: handles the optional "remove ads" purchase. We never see your payment details.
+
+The app uses no analytics or crash reporting.
 
 ## Permissions
 
-- **Camera (flashlight/torch)**: used to turn the device's flashlight on and off for the strobe effect.
-- **Microphone**: used only when you enable mic-reactive mode, to measure ambient sound level on-device. No audio is saved.
-
-## Third-Party Services
-
-None.
-
-## Data Security
-
-As no data is collected or stored on our servers, there is no risk of data exposure from this app. Content stays on your device, subject to your device's own security.
+- **Internet**: to load ads and complete purchases.
+- **Microphone**: only for the sound-reactive mode.
+- **Camera / flashlight**: to switch the torch on and off.
+- **Vibration**: haptic feedback.
 
 ## Children's Privacy
 
-This app does not knowingly collect any information from anyone, including children under the age of 13.
+The app is not directed at children under 13, and we do not knowingly collect personal data from children.
 
 ## Changes to This Privacy Policy
 
