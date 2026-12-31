@@ -29,3 +29,8 @@ https://codewithemad.github.io/privacy-policy/<category>/<product-name>/
 - [Simple Flash Card](https://codewithemad.github.io/privacy-policy/apps/simple-flash-card/)
 - [Plant Reminder](https://codewithemad.github.io/privacy-policy/apps/plant-reminder/)
 - [Pantomime](https://codewithemad.github.io/privacy-policy/apps/pantomime/)
+- [Prank Sounds](https://codewithemad.github.io/privacy-policy/apps/prank-sounds/)
+- [Spy](https://codewithemad.github.io/privacy-policy/apps/spy/)
+- [Truth or Dare](https://codewithemad.github.io/privacy-policy/apps/truth-or-dare/)
+- [How Well Do We Know Each Other](https://codewithemad.github.io/privacy-policy/apps/know-each-other/)
+- [Nothing](https://codewithemad.github.io/privacy-policy/apps/nothing/)
