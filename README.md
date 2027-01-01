@@ -29,3 +29,6 @@ https://codewithemad.github.io/privacy-policy/<category>/<product-name>/
 - [Simple Flash Card](https://codewithemad.github.io/privacy-policy/apps/simple-flash-card/)
 - [Plant Reminder](https://codewithemad.github.io/privacy-policy/apps/plant-reminder/)
 - [Pantomime](https://codewithemad.github.io/privacy-policy/apps/pantomime/)
+- [Spy](https://codewithemad.github.io/privacy-policy/apps/spy/)
+- [Mafia](https://codewithemad.github.io/privacy-policy/apps/mafia/)
+- [Werewolf](https://codewithemad.github.io/privacy-policy/apps/werewolf/)

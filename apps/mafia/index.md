@@ -1,6 +1,6 @@
 # Privacy Policy for Mafia
 
-Last updated: 2026-12-23
+Last updated: 2027-01-01
 
 Mafia ("we", "our", or "us") is a mobile party game. This policy explains what the app stores on your device, what is sent to third-party services, and the choices you have. We do not create accounts, and we do not sell your data.
 
@@ -16,7 +16,7 @@ The narrator uses the text-to-speech engine of your device. Spoken lines can inc
 
 The app uses Google services. They collect data according to Google's own policies, linked below.
 
-**Version 1.0 of Mafia shows no ads, offers no purchases, does not use the advertising ID and does not collect analytics.** It uses only Firebase Crashlytics and Firebase Remote Config. The sections about AdMob, Firebase Analytics and in-app purchases apply only from a later version that includes them.
+**Versions 1.0.x of Mafia show no ads, offers no purchases, does not use the advertising ID and does not collect analytics.** It uses only Firebase Crashlytics and Firebase Remote Config. The sections about AdMob, Firebase Analytics and in-app purchases apply only from a later version that includes them.
 
 ### Google AdMob (ads)
 
@@ -55,7 +55,7 @@ After a few finished games the app may ask you to rate it. This prompt is provid
 ## Permissions
 
 - **Internet / network state**: needed for ads, analytics, crash reports and remote settings. The game itself is fully playable offline.
-- **Advertising ID**: not used in version 1.0; used by AdMob as described above in versions with ads.
+- **Advertising ID**: not used in versions 1.0.x; used by AdMob as described above in versions with ads.
 - **Vibration**: haptic feedback during play. You can turn it off in Settings.
 - The screen is kept on while a game is running.
 
@@ -73,7 +73,7 @@ You can withdraw ad/analytics consent in **Settings → Privacy options**, reset
 
 ## Age
 
-The game is a social deduction game in which characters are eliminated, described in text only. It is not directed at children under 13, and we do not knowingly collect personal data from children.
+The game is a social deduction game in which characters are eliminated. The elimination is described in text, with painted character portraits, some holding weapons; a dead character's portrait turns grey with a "dead" stamp. It is not directed at children under 13, and we do not knowingly collect personal data from children.
 
 ## Data security
 
