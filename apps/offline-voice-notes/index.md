@@ -1,6 +1,6 @@
 # Privacy Policy for Offline Voice Notes
 
-Last updated: 2026-12-29
+Last updated: 2027-01-01
 
 Offline Voice Notes turns speech into text on your Android phone. It collects no data. It has no accounts, no advertising, no analytics, no crash reporting and no in-app purchases.
 
@@ -8,7 +8,7 @@ Offline Voice Notes turns speech into text on your Android phone. It collects no
 
 Speech is recognized on your phone. Audio is processed in memory and is never saved or sent. Your notes are stored encrypted in the app's private storage on your phone. We cannot see them. They are not included in cloud backups or device transfers, and they are deleted when you uninstall the app.
 
-If you set a password, it is used to protect the encryption key on your phone. It is never sent anywhere and cannot be reset: if you forget it, your notes cannot be recovered.
+If you set a 6-digit PIN, it is used, together with a secret kept by the Android Keystore, to protect the encryption key on your phone. It is never sent anywhere and cannot be reset: if you forget it, your notes cannot be recovered. An optional PIN hint is stored unencrypted and can be read on the lock screen by anyone holding your phone.
 
 The app also keeps your language and appearance settings and how many times it was opened. This stays on your device.
 
